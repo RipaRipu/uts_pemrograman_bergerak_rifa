@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer Gold Medallion -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="4"
+        android:pathData="M60,8 A52,52 0 1,0 60,112 A52,52 0 1,0 60,8 Z" />
+
+    <!-- Rumah Gadang Gonjong Roof -->
+    <path
+        android:fillColor="#8B1E1E"
+        android:pathData="M18,52 Q36,46 42,26 Q50,44 60,22 Q70,44 78,26 Q84,46 102,52 L92,62 H28 Z" />
+
+    <!-- Gold Roof Trim -->
+    <path
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="2.5"
+        android:pathData="M24,54 Q38,48 42,32 M60,26 V58 M96,54 Q82,48 78,32" />
+
+    <!-- Plate & Rendang Dish -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#5C1010"
+        android:strokeWidth="2.5"
+        android:pathData="M28,74 A32,12 0 1,0 92,74 A32,12 0 1,0 28,74 Z" />
+    <path
+        android:fillColor="#5C1010"
+        android:pathData="M42,72 C42,65 78,65 78,72 C78,78 42,78 42,72 Z" />
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M54,67 A4,4 0 1,0 62,67 A4,4 0 1,0 54,67 Z" />
+</vector>

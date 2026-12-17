@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PadangNiJo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/maroon_primary</item>
+        <item name="colorPrimaryVariant">@color/maroon_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/gold_dark</item>
+        <item name="colorSecondaryVariant">@color/gold_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/maroon_dark</item>
+        <item name="android:windowBackground">@color/ivory_bg</item>
+    </style>
+
+    <style name="Theme.PadangNiJo.Splash" parent="Theme.PadangNiJo">
+        <item name="android:statusBarColor">@color/maroon_primary</item>
+    </style>
+</resources>

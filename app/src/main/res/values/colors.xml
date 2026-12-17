@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minangkabau Maroon, Songket Gold & Ivory Cream -->
+    <color name="maroon_primary">#8B1E1E</color>
+    <color name="maroon_dark">#5C1010</color>
+    <color name="maroon_light">#B23A3A</color>
+
+    <color name="gold_accent">#D4AF37</color>
+    <color name="gold_dark">#B45309</color>
+    <color name="gold_soft">#FEF9E7</color>
+
+    <color name="ivory_bg">#FFFDF7</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_tint">#FDF2F2</color>
+    <color name="border_warm">#EAD6D6</color>
+
+    <color name="text_dark">#1F1A17</color>
+    <color name="text_muted">#6E5D59</color>
+    <color name="text_hint">#A3938F</color>
+
+    <color name="promo_green_bg">#DCFCE7</color>
+    <color name="promo_green_text">#166534</color>
+    <color name="status_process_bg">#FEF3C7</color>
+    <color name="status_process_text">#92400E</color>
+    <color name="danger_red">#B91C1C</color>
+    <color name="white">#FFFFFF</color>
+</resources>

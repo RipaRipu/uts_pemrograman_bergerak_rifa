@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">RM Padang Ni Jo</string>
+    <string name="tagline">Raso Asli Minangkabau • Lamak Bana</string>
+    <string name="loading_text">Menyiapkan hidangan...</string>
+
+    <string name="login_subtitle">Masuk untuk memesan hidangan Ni Jo</string>
+    <string name="register_title">DAFTAR AKUN</string>
+    <string name="register_subtitle">Buat akun baru RM Padang Ni Jo</string>
+    <string name="btn_login">Masuk Sekarang</string>
+    <string name="btn_register">Daftar Akun</string>
+    <string name="btn_reset">Bersihkan Form</string>
+    <string name="btn_logout">Keluar</string>
+
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_hidangan">Hidangan</string>
+    <string name="nav_pesanan">Pesanan</string>
+</resources>

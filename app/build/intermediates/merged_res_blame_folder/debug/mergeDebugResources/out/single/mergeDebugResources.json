@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_img_padang_tehtalua.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/img_padang_tehtalua.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/layout_activity_splash_screen.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/layout/activity_splash_screen.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_img_padang_gulai.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/img_padang_gulai.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/layout_activity_login.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/layout_fragment_hidangan.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/layout/fragment_hidangan.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_bg_badge_process.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/bg_badge_process.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/layout_fragment_pesanan.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/layout/fragment_pesanan.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_ic_receipt.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/ic_receipt.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_bg_badge_done.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/bg_badge_done.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_ic_person.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_bg_input_pill.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/bg_input_pill.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_ic_nijo_logo.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/ic_nijo_logo.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_ic_home.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_ic_dish.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/ic_dish.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/layout_fragment_beranda.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/layout/fragment_beranda.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_ic_logout.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/layout_activity_register.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/layout_item_order_history.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/layout/item_order_history.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/layout_activity_dashboard.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_img_padang_ayampop.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/img_padang_ayampop.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/layout_item_dish_grid.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/layout/item_dish_grid.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_img_padang_sayur.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/img_padang_sayur.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_ic_arrow_right.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/ic_arrow_right.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_ic_lock.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_img_padang_rendang.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/img_padang_rendang.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_img_padang_dendeng.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/img_padang_dendeng.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_bg_header_curved.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/bg_header_curved.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/layout_item_cart.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/layout/item_cart.xml"
+    },
+    {
+        "merged": "com.nijo.padanguts.app-debug-31:/drawable_ic_badge.xml.flat",
+        "source": "com.nijo.padanguts.app-main-33:/drawable/ic_badge.xml"
+    }
+]
